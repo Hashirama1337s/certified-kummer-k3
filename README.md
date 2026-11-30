@@ -163,7 +163,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 Moki & Julio (2026). A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.24216647
 ```
 
-The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.24216648. Machine-readable: [CITATION.cff](CITATION.cff). Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
+The DOI always resolves to the newest archived version. Version 1.0.1 is 10.5281/zenodo.24318282; version 1.0 is 10.5281/zenodo.24216648. Machine-readable: [CITATION.cff](CITATION.cff). Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
 
 v1.0.1: adds Open doors and figures; corrections dated 2026-11-17; no change to the certified results.
 
