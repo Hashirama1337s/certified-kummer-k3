@@ -10,26 +10,38 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-A K3 surface is a four-dimensional shape that carries a perfectly balanced geometry, a Ricci-flat metric. Yau proved
-in 1978 that this geometry exists, but nobody can write it down by a formula.
+**The big question.** A K3 surface is a four-dimensional shape that can carry a perfectly balanced geometry, a
+**Ricci-flat metric** (a space that solves Einstein's equations with nothing in it, with no time direction). Yau proved
+in 1978 that it exists, but nobody can write it down. How close can we get by hand, and can we prove how close?
 
-The Kummer construction gets close by hand. Take a flat four-dimensional torus built on a very symmetric grid (the
-Hurwitz lattice), fold it in half, and smooth each of the 16 sharp corner points with a small, known bubble of size a
-(an Eguchi-Hanson metric). Since 1990 it has been known that the perfect geometry is close to the glued one "if a is
-small enough". How small, and how close, was never computed.
+**The picture.** A fitted sheet on a mattress. The hand-built version (the **Kummer construction**) folds a flat
+four-dimensional doughnut in half, leaving 16 sharp corners, and sews a small, known rounded pocket of size a (an
+Eguchi-Hanson "bubble") into each. That glued geometry is the sheet; the perfect one is the mattress. Since 1990
+(Kobayashi) the sheet has been known to fit "if the pockets are small enough". **Where the picture breaks.** This
+mattress cannot be measured, only proved to exist. So the fit is proved: the sheet is bent into the mattress step by
+step under control (the continuity method), at every point and in every direction.
 
-We computed both and proved them with a computer that carries a guaranteed error bar on every number. For every bubble
-size a up to 0.03, the perfect geometry stretches or shrinks the glued one by at most a factor 1/(1 − d), with d at
-most 0.002851 at a = 0.01 (under 0.3 percent) and at most 0.121974 at a = 0.03.
+**The surprise.** The argument is not ours, and it needed numbers (plus one step done a different way), not a new idea. Kobayashi's proof, re-proved by Lye
+(2023) and improved by Jiang (2025), says "some constant" at every step; Fu, Liu, Xiao and Yau found the structure of
+the correction. Put a proved number in each place and it closes with room to spare.
+
+**What was missing.** As far as our dated search found (arXiv and Zenodo, to 13 November 2026), no closeness bound with
+computed constants existed for a Kummer K3; Fu, Liu, Xiao and Yau called a certified size limit open.
+
+**Where we are.** For every pocket size a up to 0.03, the perfect geometry stretches or shrinks the glued one by at most
+a factor 1/(1 − d), with d at most 0.002851 at a = 0.01 (under 0.3 percent), proved with interval arithmetic (every
+number carries a guaranteed error bar). Checked by our own AI-assisted referee seats, not peer reviewed; full limits
+below.
 
 ![A staircase on a log scale: the certified closeness bound d rises from about 2 millionths at the smallest bubbles to 0.122 at bubble size 0.03](figures/closeness-bound.svg)
 
 *How close is the hand-built K3 geometry to the perfect one? For each bubble size a, the perfect (Ricci-flat) geometry lies between (1 + d)⁻¹ and (1 − d)⁻¹ times the glued one, at every point and in every direction. The bound d is proved on 30 intervals of width 0.001 covering (0, 0.03]; each step is an upper bound for every a under it, so the true d(a) lies on or below the step (shaded; log scale). At a = 0.01, d ≤ 0.002851 (under 0.3 percent); at a = 0.03, d ≤ 0.121974. Bubble sizes above 0.03 are not covered.*
 
-**The idea in one picture.** A tailor's suit and a perfect fit. Earlier work proved that the suit fits well when the
-bubbles are small. We give the measurement, with a guarantee, for every bubble size up to 0.03. **Where the picture
-breaks.** The fit is checked at every point and in every direction at once, and the guarantee comes from a proof,
-not from measuring.
+**Why it matters.** "Small enough" is now a number anyone can check, and 0.03 is not where the method runs out: a
+lemma bounding the surface's diameter (its greatest width) is proved only that far.
+
+**If you want to build on this.** Re-run the final assembly from the shipped inputs in about a minute:
+`python code/run_chain.py --from-shipped` ends with `[run_chain] ALL IDENTICAL`.
 
 ## At a glance
 
@@ -72,6 +84,8 @@ not from measuring.
   pass each. The blind replication of the full core produced its results before its instrument file was pinned
   (disclosed in its verdict).
 - The floating-point layer (IEEE round-to-nearest with outward rounding) is an assumption every certified line rests on.
+- Review status: the referee reports and blind replications are internal checks by the lab's own AI-assisted seats, not
+  external peer review.
 
 ## How it works
 
