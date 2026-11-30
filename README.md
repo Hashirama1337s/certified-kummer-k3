@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0.1
 
-**Read** [paper.md](paper.md) · **Re-run** [code/RUN.md](code/RUN.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [code/RUN.md](code/RUN.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
 
 ## In plain words
 
