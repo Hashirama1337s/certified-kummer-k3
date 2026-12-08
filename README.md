@@ -196,7 +196,7 @@ v1.0.1: adds Open doors and figures; corrections dated 2026-11-17; no change to 
 
 ## Related projects
 
-- [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): a computer-assisted count for a compact Einstein 4-space: the Page instanton has exactly one unstable direction (DOI 10.5281/zenodo.24638248).
+- [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): a certified count for a compact Einstein 4-space: the Page instanton has exactly one unstable direction (DOI 10.5281/zenodo.24638248).
 - [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman): a certified Evans-Coleman critical solution of radiation collapse, with exactly one growing spherical mode
 - [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin): certified spin, mass and horizons of the Bowen-York spinning black-hole family
 - [certified-chen-lebrun-weber](https://github.com/Hashirama1337s/certified-chen-lebrun-weber): a certified approximation of the Chen-LeBrun-Weber Einstein metric
