@@ -10,38 +10,51 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-**The big question.** A K3 surface is a four-dimensional shape that can carry a perfectly balanced geometry, a
+**The question.** A K3 surface is a four-dimensional shape that can carry a perfectly balanced geometry, a
 **Ricci-flat metric** (a space that solves Einstein's equations with nothing in it, with no time direction). Yau proved
 in 1978 that it exists, but nobody can write it down. How close can we get by hand, and can we prove how close?
 
-**The picture.** A fitted sheet on a mattress. The hand-built version (the **Kummer construction**) folds a flat
+**The analogy.** A fitted sheet on a mattress. The hand-built version (the **Kummer construction**) folds a flat
 four-dimensional doughnut in half, leaving 16 sharp corners, and sews a small, known rounded pocket of size a (an
 Eguchi-Hanson "bubble") into each. That glued geometry is the sheet; the perfect one is the mattress. Since 1990
-(Kobayashi) the sheet has been known to fit "if the pockets are small enough". **Where the picture breaks.** This
-mattress cannot be measured, only proved to exist. So the fit is proved: the sheet is bent into the mattress step by
-step under control (the continuity method), at every point and in every direction.
+(Kobayashi) the sheet has been known to fit "if the pockets are small enough". The question becomes: how far must the
+sheet stretch or shrink, at worst, to lie exactly on the mattress? Where the picture breaks: this mattress cannot be
+measured, only proved to exist. So the fit is proved: the sheet is bent into the mattress step by step under control
+(the continuity method), at every point and in every direction.
 
-**The surprise.** The argument is not ours, and it needed numbers (plus one step done a different way), not a new idea. Kobayashi's proof, re-proved by Lye
-(2023) and improved by Jiang (2025), says "some constant" at every step; Fu, Liu, Xiao and Yau found the structure of
-the correction. Put a proved number in each place and it closes with room to spare.
+**The surprise.** The argument is not ours, and it needed numbers (plus one step done a different way), not a new
+idea. Kobayashi's proof, re-proved by Lye (2023) and improved by Jiang (2025), says "some constant" at every step; Fu,
+Liu, Xiao and Yau found the structure of the correction. Put a proved number in each place and it closes with room to
+spare.
 
-**What was missing.** As far as our dated search found (arXiv and Zenodo, to 13 November 2026), no closeness bound with
+**What nobody knew.** As far as our dated search found (arXiv and Zenodo, to 13 November 2026), no closeness bound with
 computed constants existed for a Kummer K3; Fu, Liu, Xiao and Yau called a certified size limit open.
 
-**Where we are.** For every pocket size a up to 0.03, the perfect geometry stretches or shrinks the glued one by at most
-a factor 1/(1 − d), with d at most 0.002851 at a = 0.01 (under 0.3 percent), proved with interval arithmetic (every
-number carries a guaranteed error bar). Checked by our own AI-assisted referee seats, not peer reviewed; full limits
-below.
-
-![A staircase on a log scale: the certified closeness bound d rises from about 2 millionths at the smallest bubbles to 0.122 at bubble size 0.03](figures/closeness-bound.svg)
-
-*How close is the hand-built K3 geometry to the perfect one? For each bubble size a, the perfect (Ricci-flat) geometry lies between (1 + d)⁻¹ and (1 − d)⁻¹ times the glued one, at every point and in every direction. The bound d is proved on 30 intervals of width 0.001 covering (0, 0.03]; each step is an upper bound for every a under it, so the true d(a) lies on or below the step (shaded; log scale). At a = 0.01, d ≤ 0.002851 (under 0.3 percent); at a = 0.03, d ≤ 0.121974. Bubble sizes above 0.03 are not covered.*
+**Where we are.** For every pocket size a up to 0.03, the perfect geometry stretches or shrinks the glued one by at
+most a factor 1/(1 − d), with d at most 0.002851 at a = 0.01 (under 0.3 percent), proved with interval arithmetic
+(every number carries a guaranteed error bar). Every test was sealed (prediction and pass bar hashed) before its run:
+of 15 settled seals, 8 held, 3 FAILED and 4 were VOID. The misses stay on the record: two early sampling probes that
+shaped the hand-built geometry FAILED some predictions (K1, K1c); one certificate run (WP2a) FAILED as sealed because
+two predictions used rounded constants as targets, though its exact bounds are valid and are what the proof uses; a
+sharpened-bound test (S2) was VOID because its comparator lost digits, and its re-test (S2b) held; three seals were
+replaced before any run. The three load-bearing pieces were redone by blind code written separately. Checked by the
+lab's own referee seats, not peer reviewed; full limits below.
 
 **Why it matters.** "Small enough" is now a number anyone can check, and 0.03 is not where the method runs out: a
 lemma bounding the surface's diameter (its greatest width) is proved only that far.
 
-**If you want to build on this.** Re-run the final assembly from the shipped inputs in about a minute:
+**Magic-trick line.** A geometry nobody can write down is pinned against a hand-sewn one: at bubble size 0.01 the two
+agree to within about 0.3 percent, in every direction at every point, proved.
+
+**Ceiling line.** One Kummer surface (16 equal bubbles on one fixed grid), bubble sizes up to 0.03 only, and no better
+rate than the known one; uneven or tilted bubbles are open.
+
+If you want to build on this, re-run the final assembly from the shipped inputs in about a minute:
 `python code/run_chain.py --from-shipped` ends with `[run_chain] ALL IDENTICAL`.
+
+![A staircase on a log scale: the certified closeness bound d rises from about 2 millionths at the smallest bubbles to 0.122 at bubble size 0.03](figures/closeness-bound.svg)
+
+*How close is the hand-built K3 geometry to the perfect one? For each bubble size a, the perfect (Ricci-flat) geometry lies between (1 + d)⁻¹ and (1 − d)⁻¹ times the glued one, at every point and in every direction. The bound d is proved on 30 intervals of width 0.001 covering (0, 0.03]; each step is an upper bound for every a under it, so the true d(a) lies on or below the step (shaded; log scale). At a = 0.01, d ≤ 0.002851 (under 0.3 percent); at a = 0.03, d ≤ 0.121974. Bubble sizes above 0.03 are not covered.*
 
 ## At a glance
 
