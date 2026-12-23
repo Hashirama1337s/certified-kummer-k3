@@ -12,6 +12,25 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
+**The question.** Some four-dimensional shapes can carry a perfectly balanced geometry, one that solves Einstein's equations for empty space. One such shape is called a K3 surface. Yau proved in 1978 that its perfect geometry exists, but nobody can write it down. How close can we get by hand, and can we prove how close?
+
+**The analogy.** Think of a fitted sheet on a mattress. We fold a flat four-dimensional doughnut, which leaves 16 sharp corners, and sew a small rounded pocket into each. That is the sheet. The perfect geometry is the mattress. How far must the sheet stretch, at worst, to fit exactly?
+
+**The surprise.** The argument was already there. Kobayashi's 1990 proof, later re-proved and improved by others, says "some constant" at every step. Put a proved number in each place, do one step differently, and it closes with room to spare.
+
+**What nobody knew.** As far as our dated search found, nobody had a closeness bound with computed constants for a K3 surface sewn together this way.
+
+**Where we are.** At pocket size 0.01, the two geometries agree to within 0.3 percent, in every direction at every point. The proof covers every size up to 0.03, where the bound has loosened to about 14 percent, and it assumes standard computer rounding and cited facts. Of 15 sealed tests, 8 held, 3 failed and 4 were void. Not yet reviewed by a human expert.
+
+**Why it matters.** "Small enough" is now a number anyone can check.
+
+**Magic-trick line.** A geometry nobody can write down is pinned against one sewn together by hand.
+
+**Ceiling line.** One surface, with 16 equal pockets, up to size 0.03. Uneven pockets are open.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** A K3 surface is a four-dimensional shape that can carry a perfectly balanced geometry, a
 **Ricci-flat metric** (a space that solves Einstein's equations with nothing in it, with no time direction). Yau proved
 in 1978 that it exists, but nobody can write it down. How close can we get by hand, and can we prove how close?
@@ -50,6 +69,8 @@ agree to within about 0.3 percent, in every direction at every point, proved.
 
 **Ceiling line.** One Kummer surface (16 equal bubbles on one fixed grid), bubble sizes up to 0.03 only, and no better
 rate than the known one; uneven or tilted bubbles are open.
+
+</details>
 
 If you want to build on this, re-run the final assembly from the shipped inputs in about a minute:
 `python code/run_chain.py --from-shipped` ends with `[run_chain] ALL IDENTICAL`.
