@@ -24,7 +24,7 @@ for the C^0 step, Yau's second-order inequality for the C^2 step, and certified 
 curvature, the bisectional curvature, the diameter and the positivity of ω_a. The value a0 = 0.03 is where the
 certificate stops (the proved range of our diameter lemma); it is not a limit of the method. The certificate was
 reproduced end to end from empty state, its three load-bearing pieces were replicated by blind independent code, and
-the written chain went through nine hostile referee reports. Limitations are listed in Section 7.
+the written chain went through nine strict referee reports. Limitations are listed in Section 7.
 
 ---
 
@@ -284,7 +284,7 @@ own work folder.
 
 ### 6.3 Referee rounds
 
-Nine hostile referee reports, each on a stated text; the referees re-derived the steps and ran their own checks:
+Nine strict referee reports, each on a stated text; the referees re-derived the steps and ran their own checks:
 
 1. Design skeleton: logic correct with fixes; the first approximant was wrong as built (unbounded curvature at the
    exceptional curve), which led to the cut-off.

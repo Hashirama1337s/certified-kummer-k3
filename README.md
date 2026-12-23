@@ -96,7 +96,7 @@ If you want to build on this, re-run the final assembly from the shipped inputs 
   the correction (Fu, Liu, Xiao and Yau; Correction 2026-11-17: author list updated). New: the explicit certified constants and interval. Full credit in
   [paper.md](paper.md), Section 8.
 - **Checked.** Clean-room rebuild identical to the originals; all three load-bearing pieces (the assembly, the bulk
-  residual peak, the full core) replicated by blind independent code; nine hostile referee reports; the algebraic
+  residual peak, the full core) replicated by blind independent code; nine strict referee reports; the algebraic
   steps of two lemmas checked in Lean. Not replicated blind: the curvature certificate and the outer-region cover.
 - **Honesty.** Every test was sealed before its run: 15 settled seals, 8 HOLD, 3 FAILED, 4 VOID.
 
