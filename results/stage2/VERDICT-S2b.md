@@ -13,3 +13,5 @@ Re-test of the VOID BAR-S2 (a4c39ac007; in-run comparator cancellation, REFEREE-
 Verdict as sealed: STAGE-2 PROBE CERTIFIED.
 Certified improvement on (0, 0.03] with the same certified inputs: d2/a^3 <= 765.75 on (0, 1e-4] (limsup value 763.14 at a = 0), d2(0.01) <= 8.7221e-4, d2(0.03) <= 2.85599e-2, U <= 1.0355 (was 2275.00 / 2269.27, 2.851e-3, 0.121974, 1.1694).
 Code refereed (seats/REFEREE-S2CODE.md: L5', Gamma', wiring CORRECT; independent Gamma' and d2 agree on the safe side); design refereed (seats/REFEREE-S2.md). Remaining: Andrews-Clutterbuck journal version not opened (arXiv v1 opened); eigenfunction expansion STANDARD; no blind replication of Gamma' (referee G's independent re-implementation is the nearest).
+
+**Correction (2026-12-23).** The table prints the upper bound d2(0.03) as 2.855982e-2, which rounds it down. The certified upper value is 2.8559824617908507e-2, so the safe display is 2.855983e-2. No verdict changes: the threshold is 0.035.

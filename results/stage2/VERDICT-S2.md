@@ -25,3 +25,5 @@ POST HOC diagnosis (does not change the verdict): the in-run float theorem2_floa
 - smallness U <= 1.0355 everywhere   [was 1.1694]
 Upper bounds printed rounded UP from result_s2.json.
 Not yet: the code-level referee of s2.py (REFEREE-S2 reviewed the design text); Andrews-Clutterbuck journal version not opened (arXiv v1 OPENED); eigenfunction expansion STANDARD; no blind replication of Gamma'; a0 still 0.03 (the extension to 0.05 needs the P3 input re-runs with REFEREE-S2 item 5(a) WP2b Z1 radius cap and WP3 A0 raised).
+
+**Correction (2026-12-23).** The table prints the upper bound d2(0.03) as 2.855982e-2, which rounds it down. The certified upper value is 2.8559824617908507e-2, so the safe display is 2.855983e-2. No verdict changes: the threshold is 0.035.
